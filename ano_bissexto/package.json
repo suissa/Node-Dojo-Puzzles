@@ -22,7 +22,7 @@
   ],
   "dependencies": {},
   "devDependencies": {
-    "grunt": "~0.2.15"
+    "grunt": "~1.6.1"
   },
   "keywords": [],
   "engines": {
